@@ -1,0 +1,31 @@
+# CLAUDE.md Git 정책: data/ 전체 제외 (폴더 구조 유지용 .gitkeep만 예외)
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# outputs/, logs/ 제외 (폴더 구조 유지용 .gitkeep만 예외)
+outputs/**
+!outputs/**/
+!outputs/**/.gitkeep
+
+logs/**
+!logs/**/
+!logs/**/.gitkeep
+
+# 가상환경
+.venv/
+
+# Python 캐시 / 빌드 산출물
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# OS / 편집기
+.DS_Store
+Thumbs.db
+
+# Claude Code 로컬 개인 설정
+.claude/settings.local.json
